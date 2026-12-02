@@ -4,7 +4,6 @@ MCA graduate (2026) from Christ Academy Institute for Advanced Studies, Bengalur
 
 ## What I'm working on
 - Preparing for CompTIA A+ (Core 1 studied, Core 2 in progress)
-- [Edit or delete: add TryHackMe / home lab progress here once you start it]
 
 ## Projects
 - [**CyberShield**](https://github.com/TejasNReddy/Automated-Cyber-Attack-Simulation-and-Vulnerability-Detection-System): full-stack platform for vulnerability scanning, risk assessment and reporting (Python, Flask, React.js, SQLite)
